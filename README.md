@@ -2,6 +2,10 @@
 
 A NeoForge 1.21.1 mod: a rideable spinning gear and wall rails for it.
 
+![Riding the Gear Spinner](screenshots/riding.png)
+
+![Climbing a diagonal wall rail](screenshots/wall-rails.png)
+
 ## Recipes
 - Gear Spinner: four iron ingots in a plus shape around a redstone block.
 - Spinner Rail (x12): three iron ingots across the top, a stick under each end.
