@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "gearspinner",
+  "version": "0.1.0",
+  "name": "Gear Spinner",
+  "description": "A rideable spinning gear and wall rails for it.",
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.gearspinner.GearSpinner"
+    ],
+    "client": [
+      "com.gearspinner.client.ClientSetup"
+    ]
+  },
+  "mixins": [
+    "gearspinner.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20",
+    "minecraft": "~26.4",
+    "fabric-api": "*",
+    "java": ">=25"
+  }
+}

@@ -15,6 +15,13 @@ A NeoForge 1.21.1 mod: a rideable spinning gear and wall rails for it.
 Place them on the side of a wall. Put the next one a block along and a block up to make a 45 degree climb.
 Rails straight above one another don't connect.
 
-## Fabric
-The Fabric 1.21.1 version is in `fabric-1.21.1/`. It needs Fabric API. The code at the top level is the NeoForge version.
-Download ready-made jars from the Releases page.
+## Versions
+| Minecraft | NeoForge | Fabric |
+|---|---|---|
+| 1.19.4 | | `fabric-1.19.4/` |
+| 1.20.1 | `neoforge-1.20.1/` | `fabric-1.20.1/` |
+| 1.21.1 | top level | `fabric-1.21.1/` |
+| 1.21.11 | `neoforge-1.21.11/` | `fabric-1.21.11/` |
+| 26.4 | `neoforge-26.4/` (beta) | `fabric-26.4/` |
+
+Fabric versions need Fabric API. Download ready-made jars from the Releases page.

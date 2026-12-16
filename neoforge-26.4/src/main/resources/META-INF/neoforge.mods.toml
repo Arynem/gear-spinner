@@ -1,0 +1,19 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "gearspinner"
+version = "0.1.0"
+displayName = "Gear Spinner"
+description = "A rideable spinning gear and wall rails for it."
+
+[[dependencies.gearspinner]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.4.0.0-beta,)"
+
+[[dependencies.gearspinner]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.4,)"
