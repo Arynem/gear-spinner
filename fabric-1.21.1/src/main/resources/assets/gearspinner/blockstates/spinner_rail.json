@@ -1,0 +1,238 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north",
+        "slope": "flat"
+      },
+      "apply": {
+        "model": "gearspinner:block/rail_flat"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slope": "up_right"
+      },
+      "apply": {
+        "model": "gearspinner:block/rail_up_right"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slope": "up_left"
+      },
+      "apply": {
+        "model": "gearspinner:block/rail_up_left"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "outer": "true"
+      },
+      "apply": {
+        "model": "gearspinner:block/rail_outer"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "inner_right": "true"
+      },
+      "apply": {
+        "model": "gearspinner:block/rail_inner_right"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "inner_left": "true"
+      },
+      "apply": {
+        "model": "gearspinner:block/rail_inner_left"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slope": "flat"
+      },
+      "apply": {
+        "model": "gearspinner:block/rail_flat",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slope": "up_right"
+      },
+      "apply": {
+        "model": "gearspinner:block/rail_up_right",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slope": "up_left"
+      },
+      "apply": {
+        "model": "gearspinner:block/rail_up_left",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "outer": "true"
+      },
+      "apply": {
+        "model": "gearspinner:block/rail_outer",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "inner_right": "true"
+      },
+      "apply": {
+        "model": "gearspinner:block/rail_inner_right",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "inner_left": "true"
+      },
+      "apply": {
+        "model": "gearspinner:block/rail_inner_left",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slope": "flat"
+      },
+      "apply": {
+        "model": "gearspinner:block/rail_flat",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slope": "up_right"
+      },
+      "apply": {
+        "model": "gearspinner:block/rail_up_right",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slope": "up_left"
+      },
+      "apply": {
+        "model": "gearspinner:block/rail_up_left",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "outer": "true"
+      },
+      "apply": {
+        "model": "gearspinner:block/rail_outer",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "inner_right": "true"
+      },
+      "apply": {
+        "model": "gearspinner:block/rail_inner_right",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "inner_left": "true"
+      },
+      "apply": {
+        "model": "gearspinner:block/rail_inner_left",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slope": "flat"
+      },
+      "apply": {
+        "model": "gearspinner:block/rail_flat",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slope": "up_right"
+      },
+      "apply": {
+        "model": "gearspinner:block/rail_up_right",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slope": "up_left"
+      },
+      "apply": {
+        "model": "gearspinner:block/rail_up_left",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "outer": "true"
+      },
+      "apply": {
+        "model": "gearspinner:block/rail_outer",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "inner_right": "true"
+      },
+      "apply": {
+        "model": "gearspinner:block/rail_inner_right",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "inner_left": "true"
+      },
+      "apply": {
+        "model": "gearspinner:block/rail_inner_left",
+        "y": 270
+      }
+    }
+  ]
+}

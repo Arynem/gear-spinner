@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.gearspinner.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "HumanoidModelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
